@@ -1,0 +1,21 @@
+# Render blueprint — deploy the backend with one click (New > Blueprint > this repo).
+# Free tier: no GPU/Ollama, so the deployed provider is Claude (set ANTHROPIC_API_KEY
+# in the Render dashboard; it is never committed). Docs: backend/.env.example.
+services:
+  - type: web
+    name: ai-soccer-coach-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -e .
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.6
+      - key: LLM_PROVIDER
+        value: claude
+      - key: ANTHROPIC_API_KEY
+        sync: false          # paste in the dashboard, never in git
+      - key: CORS_ORIGINS
+        sync: false          # e.g. "null,https://your-frontend.vercel.app" ("null" lets the file:// harness in)

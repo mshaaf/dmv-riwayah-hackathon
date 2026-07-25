@@ -1,0 +1,1920 @@
+# Drill catalog — imported from AI_Soccer_Coach_Drill_Library.txt by
+# scripts/import_library.py. category/difficulty/duration/equipment are
+# INFERRED heuristically — review and correct. Re-run to regenerate.
+- id: goalkeeper_footwork_and_positioning_drill
+  category: passing
+  name: Footwork And Positioning Drill
+  position: goalkeeper
+  difficulty: intermediate
+  duration_min: 8
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  - goal
+  setup: Place two cones 6 yards apart representing the goalposts. Place three additional cones in a shallow
+    arc 3 yards in front of the posts to represent different ball positions.
+  steps:
+  - Start in set position (feet shoulder-width apart, slight knee bend, weight on balls of feet, hands
+    ready at waist height).
+  - On your own signal, shuffle laterally to the right post, touch it, then shuffle back to center.
+  - Shift to the left post, touch it, return to center.
+  - Repeat for 30 seconds, maintaining proper stance throughout.
+  - Progress to moving toward each of the three forward cones, resetting each time.
+  coaching_points:
+  - Never cross your feet; use lateral shuffle steps only.
+  - Keep your eyes forward, not on your feet.
+  - Weight stays on balls of feet; never flat-footed.
+  - Hands stay ready — do not drop them to your sides between movements.
+  progression: 'Add a reaction element: call out a cone number as you approach center and react instantly.
+    Increase shuffle speed each set.'
+- id: goalkeeper_goal_kick_distribution
+  category: passing
+  name: Goal Kick Distribution
+  position: goalkeeper
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  - marker
+  setup: Place 3 target zones on the ground at 25, 35, and 45 yards using cones or flat markers. Use a
+    full-size ball on the edge of the six-yard box.
+  steps:
+  - Approach the ball from a slight angle (2 steps back, 1 step to the non-kicking side).
+  - Plant your non-kicking foot 6–8 inches beside the ball, toes pointing toward target.
+  - Strike through the lower half of the ball with the instep (laces), keeping your ankle locked and toes
+    pointed down.
+  - Drive through the ball completely — follow through so your kicking foot finishes above waist height.
+  - Aim for the 25-yard target zone for 5 kicks, then 35 yards, then 45.
+  - Track how many land within the target zone each set.
+  coaching_points:
+  - The plant foot is the most important factor for direction.
+  - Lean slightly back to get height, but not so far back you lose power.
+  - Watch the ball make contact with your foot.
+  - 'GK-specific: use the full run-up from inside the box for realistic reps.'
+  progression: 'Narrow the target zones. Add a time pressure: complete 10 kicks in 90 seconds.'
+- id: goalkeeper_sweeper_rush_sprint
+  category: shooting
+  name: Sweeper Rush Sprint
+  position: goalkeeper
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  - goal
+  setup: Mark the goal line and the top of the penalty area (18 yards). Place a cone at the 18-yard line
+    representing a loose ball.
+  steps:
+  - Start on your goal line in GK ready position.
+  - On a self-set signal (clap), sprint forward to the 18-yard cone.
+  - 'As you approach, drop into a low ready position: bent knees, arms out, body angled slightly to one
+    side to narrow the angle.'
+  - Simulate claiming the ball — scoop or dive on the cone.
+  - Return to goal line, reset, and repeat 8 times.
+  coaching_points:
+  - Commit early — hesitation is what gets you beaten.
+  - As you close, spread your body wide to reduce the shooting angle.
+  - Final two steps should be a controlled, low approach, not full sprint.
+  progression: Have a partner serve a ball at different angles. Sprint to intercept before it crosses
+    the 18-yard line.
+- id: goalkeeper_aerial_claim_jump
+  category: ball_control
+  name: Aerial Claim Jump
+  position: goalkeeper
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - partner
+  - goal
+  setup: You need a ball to throw up yourself, or a partner to serve. Mark a spot 6 yards from goal where
+    crosses typically come from.
+  steps:
+  - Start 2 yards off your line in a ready position.
+  - Toss the ball up in front of you and 1–2 feet above maximum reach.
+  - Take one step and jump off one foot, driving the opposite knee up for height.
+  - Claim the ball at the highest point with both hands — fingers spread behind the ball, thumbs nearly
+    touching to form a "W" shape.
+  - Pull the ball to your chest as you land; absorb the impact by bending your knees.
+  - 3 sets of 8 repetitions.
+  coaching_points:
+  - Claim the ball at the TOP of your jump, not on the way down.
+  - Call "KEEPER!" loudly at the moment you jump — builds habit for
+  - Land on two feet, knees bent, ball secure to chest.
+  - Do not reach — take a step forward so you meet the ball at peak.
+  progression: Have a partner serve balls from varying heights and angles. Add a lightweight defender
+    who lightly challenges to simulate match pressure.
+- id: goalkeeper_angle_cutting_drill
+  category: agility
+  name: Angle-Cutting Drill
+  position: goalkeeper
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  equipment:
+  - ball
+  - cones
+  - goal
+  setup: Set up 5 cones in a wide arc 12–18 yards from goal, representing where an attacker might receive
+    the ball in different positions.
+  steps:
+  - Start on your goal line, centered.
+  - 'Move to cone 1 (far left arc position) and set your position: step off your line to cut the angle,
+    set your stance.'
+  - Return to goal line, center, then move to cone 2 (left-center), set.
+  - Continue through all 5 cones, spending 3–5 seconds at each.
+  - For each cone, visualize where the shot would go and what part of the goal is unguarded — position
+    yourself to cover the most open area.
+  coaching_points:
+  - 'Rule of thumb: position yourself on the imaginary line between the ball'
+  - 'Wider cone positions: come off your line more to cut angle aggressively.'
+  - 'Central positions: stay narrower; don''t over-commit.'
+  - Hands stay up and ready at all positions.
+  progression: Partner calls a cone number while you are at a different cone — react and shift immediately.
+    Add time pressure.
+- id: goalkeeper_reflex_save_circuit
+  category: agility
+  name: Reflex Save Circuit
+  position: goalkeeper
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - pair
+  equipment:
+  - ball
+  - partner
+  - goal
+  setup: GK in goal. Partner stands 6–8 yards away with a supply of balls. No warm-up saves — start cold
+    to build reflexes.
+  steps:
+  - Partner fires shots in rapid succession at different heights and corners — low left, low right, mid-height,
+    top corners.
+  - GK must save without time to set between shots — shot comes within 2 seconds of the last save.
+  - 3 rounds of 10 shots each. Rest 60 seconds between rounds.
+  - Partner calls "left," "right," or "low" 0.5 seconds before striking to add a verbal reaction element.
+  coaching_points:
+  - Don't dive too early — wait until you see ball direction.
+  - 'Stay big: spread body to cover as much goal as possible.'
+  - After every save, immediately reset to center stance.
+  progression: Reduce the gap to 5 yards. Partner uses alternate feet to vary shot mechanics. Add a screen
+    (another player standing between server and GK).
+- id: center_back_long_diagonal_pass_build_up
+  category: shooting
+  name: Long Diagonal Pass (Build-Up)
+  position: center_back
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Place two target zones (each 3x3 yards) with cones at 25 and 35 yards away on diagonal angles
+    — one left, one right. Stand at the CB position just outside your own penalty area.
+  steps:
+  - Start with the ball at your feet, simulating receiving a pass from the keeper.
+  - Take 1–2 touches to set the ball on your stronger foot.
+  - Strike a long diagonal pass to the far target zone using the inside of your instep — hit through the
+    middle of the ball.
+  - 'Alternate: 5 reps to the left target, 5 to the right.'
+  - 'Track accuracy: how many land inside the 3x3 zone?'
+  coaching_points:
+  - Plant foot points toward the target.
+  - Strike through the center of the ball for a flat, penetrating pass.
+  - Do not lean back excessively — this lifts the ball too high.
+  - Follow through toward the target; don't chop at the ball.
+  progression: 'Receive a moving ball before striking. Reduce target zone to 2x2 yards. Add a time constraint:
+    ball must leave your foot within 2 touches.'
+- id: center_back_defensive_clearance_technique
+  category: conditioning
+  name: Defensive Clearance Technique
+  position: center_back
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - ball
+  - cones
+  setup: 'Set 3 cones in a line: starting cone 10 yards back, ball cone, then open space in front. Use
+    a stationary ball on the ground. Set target zones at 30 and 40 yards for where the clearance should
+    land.'
+  steps:
+  - Approach the ball from 10 yards with a determined, controlled run.
+  - Plant your non-kicking foot firmly 6–8 inches to the side of the ball.
+  - Strike through the bottom half of the ball with your laces — this creates height and distance.
+  - Keep your head over the ball slightly, body leaning into the strike.
+  - Drive through completely — follow through should send your kicking leg up past your waist.
+  - 'Goal: clear the ball to 30+ yards and to the sides of the pitch (not straight back through the middle).'
+  - 5 reps on each foot, 3 sets.
+  coaching_points:
+  - Aim for the side channels, not straight ahead.
+  - Under pressure in real games, height is as important as distance.
+  - Ankle must be locked — a loose ankle loses power and direction.
+  - 'CV Note: camera should be side-on to capture plant foot, hip rotation,'
+  progression: 'Add approach pressure: a partner runs alongside you. Serve a bouncing ball instead of
+    a stationary one.'
+- id: center_back_1v1_defensive_jockeying
+  category: ball_control
+  name: 1V1 Defensive Jockeying
+  position: center_back
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  setup: Mark a 10x15 yard channel. Attacker starts at one end with ball, defender at the 5-yard mark.
+  steps:
+  - 'Defender assumes the jockeying stance: sideways-on, knees bent, one foot forward, 1–2 yards from
+    attacker.'
+  - As attacker dribbles forward, defender shuffles backward keeping the same distance — never standing
+    upright.
+  - 'Defender''s goal: delay, force attacker to the outside, no diving in.'
+  - Only attempt to win the ball when the attacker's touch is heavy (more than 1 yard away from their
+    feet).
+  - 5 reps, swap roles.
+  coaching_points:
+  - Stay goalside at all times — never get behind the ball.
+  - Watch the ball, not the attacker's feints.
+  - 'Stay patient: the longer you hold your position, the more likely the'
+  progression: Extend the channel to 25 yards. Allow the attacker to go either direction.
+- id: center_back_recovery_sprint_and_tracking
+  category: agility
+  name: Recovery Sprint And Tracking
+  position: center_back
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  - goal
+  setup: Mark a starting cone at the halfway line and a finishing cone 25 yards away toward your own goal.
+    Place a third cone at a diagonal 5 yards to the right of the finish.
+  steps:
+  - Start at halfway cone, facing forward (as if you've been caught upfield).
+  - Turn and sprint at full pace toward the goal-side finishing cone.
+  - As you run, track an imaginary runner by looking over your shoulder every 5 yards.
+  - 'Arrive at the finish cone in a defensive body position: sideways, ready to block or challenge.'
+  - 6 reps. Rest 45 seconds between each.
+  coaching_points:
+  - Sprint on the inside shoulder of where the imaginary attacker would be.
+  - Don't run in a straight line — angle toward goal, not just toward the
+  - 'Final 5 yards: slow slightly, get sideways, do not sprint into a tackle.'
+  progression: Partner runs alongside simulating the attacker. Must not be beaten to the cone.
+- id: center_back_defensive_heading
+  category: ball_control
+  name: Defensive Heading
+  position: center_back
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  - partner
+  setup: Partner with a supply of balls, standing 8–12 yards away. Target zone marked 20 yards in a wide
+    channel to the side.
+  steps:
+  - Start in a set position, weight slightly forward.
+  - Partner tosses/kicks ball at varying heights above you.
+  - Approach the ball — step into it, never header a ball standing still.
+  - Head through the top half of the ball to direct it downward or to the side channels.
+  - Aim to clear toward the target zone — never head back through the middle.
+  - 4 sets of 8 repetitions.
+  coaching_points:
+  - Eyes open until contact.
+  - Use your forehead, not the top of your head.
+  - Neck muscles firm, use your body to generate power — not just the head.
+  - Always call for the ball before jumping.
+  progression: Serve balls from different angles. Add a light challenge from partner.
+- id: center_back_passing_under_press
+  category: first_touch
+  name: Passing Under Press
+  position: center_back
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  - cones
+  - partner
+  setup: Two cones 8 yards apart. Player with ball at one cone; partner applies light pressing pressure
+    from 3 yards away.
+  steps:
+  - Receive a serve from your partner who then immediately closes you down.
+  - Within 2 touches, shift the ball to protect it with your body, then play accurately back to a target
+    (cone, wall, or partner's feet).
+  - Partner varies the direction and intensity of press each rep.
+  - 4 sets of 10 reps.
+  coaching_points:
+  - First touch should take the ball away from pressure, not into it.
+  - Use your body as a shield between defender and ball.
+  - Stay composed — rushed decisions under press are how CBs give away
+- id: fullback_cross_delivery_inswinging
+  category: shooting
+  name: Cross Delivery — Inswinging
+  position: fullback
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - ball
+  setup: 'Place a ball at the byline/corner of the penalty area. Mark 3 target zones in the box: near
+    post (6-yard box), penalty spot, and far post area.'
+  steps:
+  - Approach the ball at a 45° angle from behind.
+  - Plant your non-kicking foot beside and slightly behind the ball, toes pointing toward the near post.
+  - Strike the outside of the ball with the inside of your foot (instep).
+  - This creates inward curl — the ball should swing toward the goal.
+  - Follow through across your body — the kicking foot should cross over your standing leg.
+  - 5 reps to each target zone; 15 reps per session.
+  coaching_points:
+  - The angle of your approach determines the curl amount.
+  - Strike 4 o'clock position on the ball (left foot) or 8 o'clock (right
+  - 'Height: aim to clear the first defender (2–3 yards high) but arrive'
+  - 'CV Note: camera captures plant foot, hip rotation, and follow-through.'
+  progression: 'Vary delivery: near post, cutback, and driven low cross in rotation.'
+- id: fullback_cut_back_cross
+  category: shooting
+  name: Cut-Back Cross
+  position: fullback
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  setup: Place a ball 1–2 yards from the byline and 5 yards inside the penalty area. Target zone at the
+    penalty spot and edge of the box.
+  steps:
+  - Approach the byline at speed with the ball (dribble in from 15 yards).
+  - At the byline, open your body and pull the ball back across the face of goal using the inside of your
+    foot.
+  - The ball should travel along the ground to the penalty spot area.
+  - Power should be controlled — not a shot, a firm rollback.
+  - 10 reps from each side of the box.
+  coaching_points:
+  - The cut-back is most dangerous when the ball arrives at the penalty
+  - 'Disguise: approach as if you are going to cross high, then cut back.'
+  - Keep the ball rolling along the ground — aerial cut-backs are harder
+- id: fullback_defensive_recovery_sprint
+  category: agility
+  name: Defensive Recovery Sprint
+  position: fullback
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Mark two cones 25 yards apart — one at the attacking wide position (where a fullback pushes up
+    to), one at the defensive position near the back line.
+  steps:
+  - Start at the advanced cone, simulating having just played a pass forward.
+  - On signal, turn and sprint at full pace back to the defensive cone.
+  - Arrive in a defensive sideways stance, ready to track a runner.
+  - 8 reps. Rest 40 seconds between each.
+  coaching_points:
+  - Don't jog back — sprint. The 3 seconds you lose jogging is the 3
+  - Look over your shoulder while sprinting to track the play.
+  - Arrive in a stance, not running through the cone.
+  progression: Partner runs alongside as the attacking winger — race them back to the defensive position.
+- id: fullback_1v1_defensive_side_shuffle
+  category: passing
+  name: 1V1 Defensive Side-Shuffle
+  position: fullback
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Mark a 5-yard wide channel down the flank. Cone at the top as the starting point.
+  steps:
+  - 'Face forward, adopt the defensive jockeying stance: sideways, bent knees, one foot forward.'
+  - Shuffle laterally the length of the channel (25 yards), maintaining proper stance.
+  - Reverse direction and shuffle back.
+  - 4 sets of 2 lengths.
+  coaching_points:
+  - Never cross your feet.
+  - Hips stay low and squared to the imaginary attacker throughout.
+  - Keep your inside shoulder toward the goal — channel attacker toward
+  - Head stays up; don't watch your feet.
+  progression: Partner dribbles alongside you as the attacker — react to their direction changes.
+- id: fullback_overlapping_run
+  category: first_touch
+  name: Overlapping Run
+  position: fullback
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - cones
+  - goal
+  setup: Winger cone at the touchline (25 yards from goal). Fullback starts 10 yards behind and 5 yards
+    inside.
+  steps:
+  - Winger begins dribbling forward along the touchline.
+  - Fullback times their run to burst past the winger from behind on the outside — this is the overlap.
+  - Winger passes into the space ahead of the fullback's run.
+  - Fullback receives and delivers a cross without breaking stride.
+  - 8 reps. Swap roles every 4.
+  coaching_points:
+  - Fullback should start the run when the winger is about to be closed
+  - 'Communication: winger calls "on" to signal they will play it.'
+  - Receive ball with your outside foot to maintain pace into the cross.
+- id: fullback_long_throw_in_technique
+  category: passing
+  name: Long Throw-In Technique
+  position: fullback
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment: []
+  setup: Mark the touchline. Place target zones at 15, 20, and 25 yards from the throw position.
+  steps:
+  - Stand 4–5 yards from the touchline for the run-up.
+  - Hold the ball with both hands behind your head, fingers spread wide.
+  - Arch your back, step to the line, and release as you drive your body forward.
+  - The ball must be released before both feet cross the line.
+  - 'Follow through: arms drive forward and down past your ears.'
+  - 5 throws per target zone.
+  coaching_points:
+  - The run-up generates power — don't stand still.
+  - Both feet must be on or behind the line at release.
+  - 'Target the near-post area: most dangerous for the defense to clear.'
+  - 'CV Note: camera captures arm arc, body arch, and release point.'
+  progression: Increase distance targets. Add spin by releasing off one side slightly.
+- id: def_mid_pivot_turn_receive_and_play_forward
+  category: first_touch
+  name: Pivot Turn — Receive And Play Forward
+  position: def_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - cones
+  setup: Place a cone behind you (representing the pass source) and two target cones 10 yards ahead at
+    45° angles left and right.
+  steps:
+  - Stand facing away from the target, as if receiving a back-pass under pressure.
+  - Simulate receiving the ball — take a touch to control it on your back foot.
+  - In one movement, pivot 180° by spinning on your standing leg, pulling the ball with your other foot.
+  - Drive 3–5 yards forward and pass/drive to one of the front target cones.
+  - Return, reset, repeat on the other side. 8 reps per side.
+  coaching_points:
+  - The pivot should be tight and low — don't stand up during the turn.
+  - Scan before you receive — know which target you're turning to before
+  - 'CV Note: ideal for analyzing hip rotation, body lean, and follow-through.'
+  progression: Partner applies light pressure from behind. Turn must be completed before they can tackle.
+- id: def_mid_short_long_distribution_circuit
+  category: passing
+  name: Short-Long Distribution Circuit
+  position: def_mid
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  - wall
+  setup: Place a wall or cone at 5 yards (short pass target) and a cone at 30 yards (long diagonal target).
+  steps:
+  - Pass accurately to the 5-yard target (wall or cone).
+  - Control the return (from wall) or walk to the cone.
+  - Immediately strike a long diagonal pass to the 30-yard target.
+  - Jog to retrieve the ball.
+  - 'Repeat in reverse: long first, then short.'
+  - 5 cycles (10 total passes) per set. 3 sets.
+  coaching_points:
+  - The short pass should be firm and accurate along the ground.
+  - 'For the long ball: different technique — lean back slightly more for'
+  - Real DMs constantly switch between these ranges — train both as a
+- id: def_mid_ball_retention_shielding
+  category: ball_control
+  name: Ball Retention Shielding
+  position: def_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment: []
+  setup: Mark a 5x5 yard square. Both players inside.
+  steps:
+  - Ball player receives ball and immediately shields it from the defender.
+  - Use your body (arm out, body turned sideways) to keep your body between defender and ball at all times.
+  - Move with the ball using small touches, always maintaining the shield.
+  - Defender applies moderate pressure — no full tackles.
+  - 'Goal: hold possession for 10 seconds without losing the ball.'
+  - 5 reps, then swap.
+  coaching_points:
+  - Drop your center of gravity by bending your knees.
+  - Use your arm legally to feel where the defender is — do not push.
+  - Small, frequent touches keep the ball close and controllable.
+- id: def_mid_broken_field_carry
+  category: ball_control
+  name: Broken Field Carry
+  position: def_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Set up 8 cones in a zigzag pattern, each 3 yards apart, over a 20-yard distance.
+  steps:
+  - Dribble through the cones at pace using the inside and outside of both feet to navigate each gate.
+  - Keep head up between cones — don't look at the ball except to make contact.
+  - Exit cleanly at the end and play a pass to a wall or target.
+  - 6 runs. Time yourself; try to improve each set.
+  coaching_points:
+  - Use the outside of your foot to carry around each cone, not the inside
+  - 'Head up is non-negotiable for a DM: you must see the field while'
+  - Don't slow down at cones — change direction without breaking stride.
+- id: def_mid_box_to_box_endurance_run
+  category: agility
+  name: Box-To-Box Endurance Run
+  position: def_mid
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  equipment: []
+  setup: Mark two penalty areas (or equivalent 18-yard lines) on a pitch. If no pitch available, mark
+    36 yards.
+  steps:
+  - Sprint from one box line to the other at full pace.
+  - Touch the line, immediately sprint back.
+  - Repeat for 5 full lengths (5 x 36 yards = 180 yards total).
+  - Rest 90 seconds, then complete 3 full sets.
+  coaching_points:
+  - This drill simulates the box-to-box demands of a DM.
+  - 'Focus on maintaining sprint form even when tired: drive knees, pump'
+  - Touch the line fully each time — don't cut corners.
+  progression: 'Add a technical element: receive and play a pass at each end before sprinting back.'
+- id: def_mid_press_resistance_and_lay_off
+  category: first_touch
+  name: Press Resistance And Lay-Off
+  position: def_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - partner
+  setup: Player receives in a 5x5 yard zone. Partner presses immediately on receipt.
+  steps:
+  - Receive a serve from a second partner (or wall).
+  - The pressing partner immediately applies pressure from 2 yards.
+  - Lay the ball back first time or after one controlling touch to a third cone/target behind you.
+  - 10 reps. Pressing partner alternates approach angle.
+  coaching_points:
+  - Scan before receiving so you know where to lay off.
+  - First touch must take the ball slightly away from the pressure.
+  - The lay-off should be firm — not a weak pass that the presser can
+- id: central_mid_receiving_between_the_lines
+  category: first_touch
+  name: Receiving Between The Lines
+  position: central_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - ball
+  - cones
+  - wall
+  - partner
+  setup: Place two cones 5 yards apart representing the opponent's lines. Stand between them. Serve the
+    ball to yourself using a wall or have a partner play it in.
+  steps:
+  - 'Before the ball arrives: open your body (half-turn so you can see both directions), scan left and
+    right.'
+  - Receive the ball with your back foot (the one further from the passer).
+  - Your first touch should take the ball forward into space, not back to the passer.
+  - Drive 5 yards forward and play a pass to a target cone.
+  - Return, reset, receive from the other direction. 12 reps per side.
+  coaching_points:
+  - The scan before receiving is the whole point — you can't play forward
+  - Body should be half-turned BEFORE the ball arrives, not after.
+  - 'CV Note: camera side-on captures shoulder angle, body orientation,'
+  progression: Partner calls "LEFT" or "RIGHT" as you receive — play to that side immediately.
+- id: central_mid_driven_pass_accuracy
+  category: shooting
+  name: Driven Pass Accuracy
+  position: central_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Two target cones or a narrow gate (2 yards wide) at 25 and 35 yards.
+  steps:
+  - Ball at your feet. Take one touch to set.
+  - Strike a low, driven pass through the gate — ball should stay under waist height the entire flight.
+  - Use the instep (laces) through the center of the ball.
+  - Non-kicking foot points at the target; follow through toward it.
+  - 5 reps to each distance, both feet. Track accuracy percentage.
+  coaching_points:
+  - The driven pass is about pace and precision — not a hoofed clearance.
+  - Strike through the middle of the ball. Catch it slightly underneath
+  - Head slightly over the ball to keep it low.
+- id: central_mid_combination_wall_pass
+  category: passing
+  name: Combination Wall Pass
+  position: central_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  - wall
+  setup: Wall at 5 yards. Mark a start cone and a finish cone 10 yards ahead.
+  steps:
+  - Pass firmly to the wall.
+  - As the ball rebounds, move forward and receive moving.
+  - Pass back to the wall immediately (1-2 touch).
+  - Continue moving forward while keeping the combination going.
+  - After 10 yards of combinations, finish with a driven pass or shot.
+  - 8 lengths. Rest 30 seconds between each.
+  coaching_points:
+  - Move forward between each pass — the combination moves you forward.
+  - Keep your body open on each receipt — you should always be able to
+  - The wall pass simulates the midfielder laying off and moving, just
+- id: central_mid_shot_from_outside_the_box
+  category: shooting
+  name: Shot From Outside The Box
+  position: central_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - wall
+  - goal
+  setup: Ball served (thrown against wall or dropped) to create a bouncing ball at 22–25 yards from goal.
+  steps:
+  - Set up a bouncing ball by throwing against a wall or dropping from waist height.
+  - As the ball bounces up, position your body to strike a half-volley (hit just as it leaves the ground).
+  - Plant foot beside the ball; laces through the middle; ankle locked.
+  - Drive the ball low to the corner — don't blast it over the bar.
+  - '10 attempts. Goal: keep 7 of 10 on target.'
+  coaching_points:
+  - Timing is everything — too early and it balloons, too late it skips.
+  - Strike through the center-bottom — this imparts topspin and keeps it
+  - Lean forward, head over the ball.
+- id: central_mid_box_to_box_stamina_circuit
+  category: conditioning
+  name: Box-To-Box Stamina Circuit
+  position: central_mid
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  equipment:
+  - cones
+  setup: Penalty boxes or 40-yard course. Cones at each end for technical work.
+  steps:
+  - Sprint from box to box (40 yards).
+  - 'At each end, perform a technical task: a wall pass (2 reps), 5 juggles, or a shooting technique.'
+  - Sprint back. That is 1 cycle.
+  - Complete 6 cycles with no rest.
+  - Rest 2 minutes. Complete 3 total sets.
+  coaching_points:
+  - The technical task simulates having to perform skills while fatigued.
+  - Don't let technique drop when tired — maintain form even at 80%
+- id: central_mid_transition_sprint_attack_to_defend
+  category: agility
+  name: Transition Sprint — Attack To Defend
+  position: central_mid
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  equipment: []
+  setup: Mark an advanced attacking position (final third) and a defensive mid position (middle third)
+    30 yards apart.
+  steps:
+  - Start at the advanced cone.
+  - On signal, sprint at full pace back to the defensive cone.
+  - Arrive in a defensive stance — sideways, weight on balls of feet.
+  - Hold for 3 seconds, then sprint forward to the advanced cone again.
+  - 8 repetitions. Rest 45 seconds between each.
+  coaching_points:
+  - The 3-second hold at the defensive end is critical — it prevents
+  - Sprint the full distance; don't cruise the last 5 yards.
+- id: att_mid_cruyff_turn_drill
+  category: ball_control
+  name: Cruyff Turn Drill
+  position: att_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - cones
+  setup: A cone representing a defender 5 yards ahead. Target zone behind and to the side.
+  steps:
+  - Dribble toward the cone at moderate pace.
+  - As you reach it, fake a cross or pass by opening your hips to one side.
+  - Instead of following through, drag the ball back with the inside of your foot across your standing
+    leg.
+  - Pivot 180° and drive into the space behind you in the opposite direction.
+  - 5 reps left side, 5 right side. Rest 30 seconds between sets.
+  coaching_points:
+  - 'The fake must be convincing: open your hips, make the defender commit.'
+  - The drag-back is one motion — don't pause between the fake and the pull.
+  - Accelerate out of the turn immediately — the Cruyff only works at pace.
+  - 'CV Note: hip rotation and body deception are clearly visible side-on.'
+  progression: Live defender who can commit on the fake. Narrow the exit lane to make accuracy of the
+    turn more important.
+- id: att_mid_dribbling_in_tight_spaces
+  category: ball_control
+  name: Dribbling In Tight Spaces
+  position: att_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: 6 cones in two rows of 3, each gate 1 yard wide, spaced 2 yards apart.
+  steps:
+  - Dribble through each gate with only 1–2 touches.
+  - Change direction sharply at each gate using inside/outside of foot.
+  - Keep the ball within 1 foot of your feet at all times.
+  - Do not look at the ball — look through the next gate.
+  - 6 runs. Time each one.
+  coaching_points:
+  - 'Use both feet: don''t drag everything onto your strong foot.'
+  - Low, sharp changes of direction — don't plant wide, stay compact.
+  - 'This is the core movement pattern of the #10 in tight spaces between'
+  progression: Reduce gate width to half a yard. Partner adds passive pressure from behind.
+- id: att_mid_shooting_from_the_10_channel
+  category: shooting
+  name: Shooting From The 10 Channel
+  position: att_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  - goal
+  setup: Start 20 yards from goal, 5–8 yards to one side (the "half-space"). Place a cone to cut around
+    before shooting.
+  steps:
+  - Dribble toward the cone (simulating a defender).
+  - Cut inside past the cone using the outside of your strong foot.
+  - Open up your body for the shot — plant foot alongside the ball.
+  - Strike to the far post using your instep, keeping the ball low.
+  - 8 reps from each side.
+  coaching_points:
+  - The cut inside creates the shooting angle — a direct run gives the
+  - 'Strike early: don''t over-dribble into the box, shoot from outside.'
+  - Far post is the target — it's the hardest for the keeper to reach.
+  - 'CV Note: capture the cut-inside mechanics and shooting form together.'
+- id: att_mid_drag_back_and_shoot
+  category: shooting
+  name: Drag-Back And Shoot
+  position: att_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  - goal
+  setup: Ball at feet, cone 2 yards behind representing pressure. Target goal or cones in front.
+  steps:
+  - Receive the ball with a defender closing from behind (simulate the pressure).
+  - In one fluid motion, drag the ball back under your foot using the sole.
+  - Shift direction 90° to create space.
+  - Immediately strike on the opened-up angle.
+  - 5 reps left, 5 right. Alternate the drag direction each rep.
+  coaching_points:
+  - The drag-back must be low and close to the foot — don't push it too far.
+  - The shot follows the drag immediately — no reset.
+  - Works best when you've sold the defender that you're going the other way.
+- id: att_mid_chip_pass_accuracy
+  category: passing
+  name: Chip Pass Accuracy
+  position: att_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  setup: A crossbar, rope, or cone at 4 feet height, 15–20 yards away. Target zone on the far side where
+    the ball should land.
+  steps:
+  - Strike underneath the ball with a stabbing motion using your instep.
+  - Short, sharp follow-through — not a full swing like a normal pass.
+  - Ball should arc up, over the obstacle, and drop into the target zone.
+  - 10 reps from different distances and angles.
+  coaching_points:
+  - Don't follow through fully — the chip is a stab, not a sweep.
+  - Plant foot closer to the ball than a normal pass.
+  - Use the chip to beat a pressing goalkeeper or to thread over a high line.
+- id: att_mid_movement_into_pocket_and_turn
+  category: first_touch
+  name: Movement Into Pocket And Turn
+  position: att_mid
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  - cones
+  setup: Two cones 10 yards apart representing two defenders. Ball player runs between them to receive.
+  steps:
+  - Start 10 yards behind the defensive line (cones).
+  - Make a timed run to receive between the cones.
+  - Partner plays ball into feet the moment you enter the space.
+  - One touch to control, one more to turn or play forward.
+  - Complete the action within 1.5 seconds.
+  - 10 reps. Vary entry angle each rep.
+  coaching_points:
+  - The run must be timed — arrive when the passer is ready.
+  - Receive with an open body — scan was done before the run.
+  - Fast, decisive movement out of the pocket. Hesitation loses the space.
+- id: winger_speed_dribbling_down_the_channel
+  category: ball_control
+  name: Speed Dribbling Down The Channel
+  position: winger
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - ball
+  - cones
+  setup: Mark a channel 5 yards wide from the halfway line to the byline (30–35 yards). Ball starts at
+    the halfway cone.
+  steps:
+  - Start dribbling at a jogging pace.
+  - At the 10-yard mark, accelerate to near-full sprint while keeping the ball within 2 yards of your
+    feet.
+  - Use the laces/outside of your foot for touches — not the inside (too slow at pace).
+  - Arrive at the byline in balance, ready to cross.
+  - 8 runs, alternating channels (left and right flank).
+  coaching_points:
+  - 'Touch intervals matter: too many touches and you slow down; too few'
+  - At full sprint, push the ball 2–3 yards ahead and chase — that is
+  - 'Head up: scan the box as you approach.'
+  - 'CV Note: captures dribbling cadence, body lean, and touch frequency.'
+  progression: A partner applies passive pressure from outside the channel — adds a tracking defender
+    element.
+- id: winger_cut_inside_onto_strong_foot
+  category: shooting
+  name: Cut Inside Onto Strong Foot
+  position: winger
+  difficulty: intermediate
+  duration_min: 8
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Cone 5 yards inside the touchline representing a defender. Start 15 yards back on the wide channel.
+  steps:
+  - Dribble toward the cone at pace, keeping the ball on your outside foot.
+  - At the cone, plant your outside foot, shift weight, and use your outside foot to cut the ball inside
+    (across your body).
+  - Open your shooting/passing angle and immediately shoot or deliver.
+  - 5 reps cutting to the left (right-footed winger on the right), 5 right.
+  coaching_points:
+  - The cut must be sharp — a smooth curve gets read by the defender.
+  - Plant your foot to the outside of the ball to create the cut angle.
+  - Get the shot/pass off quickly after the cut — you have 1–2 seconds
+  - 'CV Note: ideal for capturing the deceleration, plant, cut motion.'
+- id: winger_quick_feet_acceleration_burst
+  category: ball_control
+  name: Quick-Feet Acceleration Burst
+  position: winger
+  difficulty: intermediate
+  duration_min: 8
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  - ladder
+  setup: Ladder or 5 flat cones 1 yard apart. 10-yard sprint zone beyond the last cone.
+  steps:
+  - 'High-knee ladder run: one foot per square, as fast as possible.'
+  - Exit the last rung and immediately burst into a 10-yard sprint at maximum speed.
+  - Decelerate, jog back, repeat.
+  - 8 reps. Focus on the transition from footwork to sprint — this is the moment a winger escapes their
+    marker.
+  coaching_points:
+  - The burst AFTER the ladder is the drill — don't stop at the end.
+  - Drive your knees and arms on the sprint exit.
+  - Simulates the quick feet needed to beat a tight marker and then
+- id: winger_cross_delivery_variations
+  category: passing
+  name: Cross Delivery Variations
+  position: winger
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  setup: 'Ball at different positions: byline, cutback zone, and 10 yards outside the box. Target zones:
+    near post, penalty spot, far post.'
+  steps:
+  - Inswinging cross (inside of foot, ball curls toward goal).
+  - Outswinging cross (inside of foot from the other angle, ball curls away from goal — harder for keeper
+    to claim).
+  - Driven low cross (laces, flat and fast across the face of goal).
+  - Cut-back (pull ball back along the ground to penalty spot).
+  coaching_points:
+  - 'Different deliveries suit different situations: inswing for near-post'
+  - The driven low cross is highest percentage — hardest for keepers
+  - 'Track accuracy: how many land in the target zone?'
+- id: winger_fake_cross_and_cut_inside
+  category: shooting
+  name: Fake Cross And Cut Inside
+  position: winger
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  setup: Cone at the byline as a defender. Ball approached from 10 yards behind.
+  steps:
+  - Dribble to the byline as if setting up a cross.
+  - 'Shape your body for a cross: open hips, plant foot, arm back.'
+  - At the last moment, pull the ball back inside with the sole of your foot.
+  - Cut inside at a 90° angle and drive toward goal.
+  - 5 reps each side.
+  coaching_points:
+  - The fake must fully commit the defender — open your hips all the way.
+  - The cut-back is instant; don't pause to set.
+  - Creates the shooting angle from a wide position.
+- id: winger_1v1_beating_a_defender
+  category: ball_control
+  name: 1V1 Beating A Defender
+  position: winger
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  setup: 5x20 yard channel. Attacker with ball at one end, defender in the middle.
+  steps:
+  - 'Attacker dribbles forward and attempts to beat the defender using any skill: step-over, cut, feint,
+    or acceleration.'
+  - If attacker reaches the far end, they score.
+  - If defender wins ball, they dribble back to center and reset.
+  - 10 reps. Swap roles.
+  coaching_points:
+  - Use the first 2–3 yards to assess defender's stance and weight.
+  - Commit to your move — half-measures get read.
+  - Acceleration after the move wins more often than the move itself.
+- id: striker_shooting_form_power_strike
+  category: shooting
+  name: Shooting Form — Power Strike
+  position: striker
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - ball
+  - goal
+  setup: Ball at rest or after a short dribble, 18–22 yards from goal. Camera positioned side-on, full
+    body in frame.
+  steps:
+  - Approach the ball at a slight angle (3–4 steps back and 2 to the side).
+  - Plant your non-kicking foot 6–8 inches beside the ball, toes pointing at the target.
+  - Knee of planting leg slightly bent — do not lock it.
+  - Swing the kicking leg back from the hip, not just the knee.
+  - Strike through the center of the ball with your laces (the flat bone above the toes) — ankle locked,
+    toes down.
+  - 'Follow through: kicking leg continues up past waist height.'
+  - '10 shots per session. Aim for corners. Key Coaching Points (what MediaPipe measures): - Plant foot
+    angle: should point toward the target, 20–28° open. - Knee flexion at contact: ideally 25–35° bend
+    in the standing leg. - Hip rotation: torso should rotate through the ball at contact. - Follow-through:
+    full, not truncated — truncated follow-through reduces power and accuracy.'
+  coaching_points: []
+  progression: First-time shooting from a pass. Shooting after a touch to control a moving ball. Under
+    time pressure from an approaching defender (cone).
+- id: striker_placed_finish_side_foot
+  category: shooting
+  name: Placed Finish — Side Foot
+  position: striker
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  - goal
+  - marker
+  setup: Ball at 12–18 yards. Target markers in each corner of the goal (or substitute cones at each post).
+  steps:
+  - Approach the ball at a very slight angle.
+  - Plant foot beside the ball, hips squared to the target corner.
+  - Strike with the inside of your foot (the flat bone of the arch).
+  - Follow through directly at the target.
+  - 5 reps to each corner. 20 total per session.
+  coaching_points:
+  - Accuracy beats power here — no wind-up, just precision.
+  - Body is square; don't open up too wide or the ball goes across goal.
+  - 'Low finish always: below knee height is hardest for a keeper to stop.'
+  - 'Common error: swinging the leg too wide reduces accuracy.'
+  progression: Shoot first-time from a rolled pass. Add a pressure cone that forces a decision within
+    1 second.
+- id: striker_penalty_technique
+  category: shooting
+  name: Penalty Technique
+  position: striker
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - goal
+  setup: Ball at the penalty spot (12 yards from goal). Target zones in each corner of the goal.
+  steps:
+  - Choose your corner before your run-up — decide and commit.
+  - Place ball on spot. Step back 4–5 paces, 1–2 paces to the side.
+  - 'Controlled approach: don''t sprint, steady pace.'
+  - Keep eyes on the ball at the last 3 steps.
+  - Strike with power (laces to a corner) or placement (inside foot).
+  - Same routine every time — build a consistent pre-kick habit.
+  - 10 penalties per session. Track make rate.
+  coaching_points:
+  - Pick a spot and do not change your mind — hesitation causes misses.
+  - The goalkeeper is irrelevant — shoot to the spot, not away from the keeper.
+  - Consistent run-up builds muscle memory under pressure.
+  - 'CV Note: ideal for capturing approach, plant foot, and follow-through.'
+- id: striker_first_touch_and_shoot
+  category: shooting
+  name: First Touch And Shoot
+  position: striker
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  - cv
+  equipment:
+  - ball
+  - partner
+  - goal
+  setup: Partner with supply of balls 10 yards away. Striker starts with their back to goal.
+  steps:
+  - Partner plays ball to your feet from 10 yards.
+  - First touch must take the ball forward at a shooting angle.
+  - Second touch is the shot — low, to a corner.
+  - No more than 2 touches total.
+  - 10 reps from each side. Partner varies height and speed of serve.
+  coaching_points:
+  - The first touch is the shot setup — a poor first touch makes a good
+  - Touch forward at 45° — not straight ahead (too close to keeper) or
+  - Shoot early before an imaginary defender closes you down.
+- id: striker_hold_up_play_and_lay_off
+  category: first_touch
+  name: Hold-Up Play And Lay-Off
+  position: striker
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  - partner
+  - goal
+  setup: Striker starts with back to goal, 20 yards out. Partner with ball at 30 yards.
+  steps:
+  - Partner plays a firm pass to your feet.
+  - Receive under control, immediately adopt a shielding body position (back to the incoming defender/partner).
+  - Hold for 3 seconds as partner applies moderate pressure.
+  - Lay off to a third target (cone or second partner's position) with one precise pass.
+  - 8 reps. Vary which side you lay off to.
+  coaching_points:
+  - Chest faces your own goal; protect the ball with your whole body.
+  - First touch should take ball slightly to the side, not straight back.
+  - The lay-off should be at the right weight — too hard and the midfielder
+- id: striker_header_on_goal
+  category: shooting
+  name: Header On Goal
+  position: striker
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - partner
+  setup: Partner delivers crosses/serves from wide positions at varying heights. Striker positions in
+    the box.
+  steps:
+  - Start 2–3 yards behind where you expect to head the ball.
+  - Time your run so you arrive at the ball going forward.
+  - Drive through the top half of the ball with your forehead.
+  - Direct the header downward and to the corner.
+  - '10 headers: 5 from each side, varying near post and far post.'
+  coaching_points:
+  - Head through the top half of the ball to direct it downward.
+  - Eyes open — watch the ball make contact with your head.
+  - Generate power from your neck and body, not a passive lean forward.
+  - 'Timing the run is the hardest part: practice the approach movement'
+- id: tiki_taka_4v1_rondo
+  category: passing
+  name: 4V1 Rondo
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - team
+  equipment: []
+  setup: Mark a 10x10 yard square. 4 players on the outside, 1 defender in the middle.
+  steps:
+  - The 4 outside players maintain possession — 2-touch limit.
+  - The defender tries to intercept or force an error.
+  - When the defender wins possession or forces a ball out, the player who lost possession becomes the
+    new defender.
+  - Play 5-minute rounds. Count touches and errors.
+  coaching_points:
+  - Move after every pass — never stand still.
+  - Always maintain a triangle shape with two players beyond the ball.
+  - Call for the ball and give clear signals with your body for where you
+  - Progress to 1-touch for advanced players.
+  progression: 4v2 (two defenders) dramatically increases difficulty and is the Barcelona standard for
+    intermediate training.
+- id: tiki_taka_6v3_rondo
+  category: passing
+  name: 6V3 Rondo
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - team
+  equipment: []
+  setup: 15x15 yard area or circular area. 6 players around the perimeter, 3 defenders in the center.
+  steps:
+  - 6 perimeter players keep possession. 2-touch limit.
+  - 3 defenders press collectively — they must work together to win possession.
+  - If defenders win the ball or force it out, the player who lost possession swaps with one defender.
+  - 6-minute rounds.
+  coaching_points:
+  - Playing around the outside is easy — playing through the middle is the
+  - Defenders should press as a unit — one presses, two block passing lanes.
+  - Perimeter players must constantly reposition for the best passing angle.
+- id: tiki_taka_one_touch_wall_passing
+  category: passing
+  name: One-Touch Wall Passing
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - wall
+  setup: Wall at 6–8 yards. Mark a 3x3 yard zone where passes must land on the wall.
+  steps:
+  - Strike ball firmly at the target zone on the wall.
+  - As it rebounds, move slightly and strike it again one-touch.
+  - 'Maintain a rhythm: strike, move, strike, move.'
+  - Do not stop the ball between strikes.
+  - 3 sets of 30 seconds. Count consecutive one-touch returns.
+  coaching_points:
+  - Body position on receipt determines where the next pass goes.
+  - Weight on balls of feet; never flat-footed between passes.
+  - Move slightly each time — don't stand in the same spot.
+  - This builds the rapid-fire rhythm required in high-level tiki-taka play.
+- id: tiki_taka_triangle_passing_circuit
+  category: passing
+  name: Triangle Passing Circuit
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 15
+  tags: []
+  equipment:
+  - cones
+  setup: 3 cones forming a triangle, each 8–10 yards apart.
+  steps:
+  - Player 1 at cone A passes to Player 2 at cone B.
+  - Player 1 sprints to cone C.
+  - Player 2 passes to cone C, Player 2 then sprints to cone A.
+  - Continue circulating around the triangle.
+  - 2-touch limit. 4 minutes without stopping.
+  coaching_points:
+  - Move to the next cone BEFORE the pass arrives there.
+  - Passes must be firm and accurate — a weak pass kills the rhythm.
+  - This drill embeds the "pass and move" principle that is the backbone
+- id: tiki_taka_receiving_body_shape
+  category: first_touch
+  name: Receiving Body Shape
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - ball
+  - wall
+  - partner
+  setup: Ball played from behind (wall or partner). Target pass zone in front and to both sides.
+  steps:
+  - 'Before the ball arrives: rotate your body half-open (turn shoulders 45–90° toward one side) so you
+    can see both directions.'
+  - Receive the ball on your back foot (the one further from the passer).
+  - Cushion the receive — don't let it bounce off.
+  - Immediately play the ball forward to a target.
+  - Reset, receive from the other side. 10 reps each side.
+  coaching_points:
+  - The scan happens BEFORE the ball arrives — by the time it reaches you,
+  - The half-turn body position is what makes playing forward possible
+  - 'CV Note: body angle and shoulder orientation are clearly readable.'
+- id: tiki_taka_2v1_combination_passing
+  category: passing
+  name: 2V1 Combination Passing
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment: []
+  setup: 10x15 yard channel. 2 attackers, 1 passive-to-moderate defender.
+  steps:
+  - Two attackers enter the channel with the ball.
+  - Using wall passes and overlap movements, advance to the far end.
+  - Defender blocks passing lanes — must work around them.
+  - Attackers may not hold the ball more than 2 touches.
+  - 8 reps, then defender swaps.
+  coaching_points:
+  - 'Communication: the player without the ball calls "wall" or "over"'
+  - Move into space as soon as your pass leaves your foot.
+  - The 2v1 combination is the fundamental building block of tiki-taka
+- id: tiki_taka_positional_play_grid
+  category: passing
+  name: Positional Play Grid
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - team
+  equipment:
+  - ball
+  setup: 15x15 yard grid with 4 players, no ball initially. Each player holds a position at one side of
+    the square.
+  steps:
+  - Begin passing with one ball.
+  - Every player must always be at a different side of the square — constant repositioning.
+  - After passing, immediately move to the side left empty by the player who received.
+  - 4 minutes. Progress to 2-touch only.
+  coaching_points:
+  - 'This drills positional awareness: the foundation of tiki-taka is'
+  - Never two players on the same side.
+  - Quick movement after passing is mandatory.
+- id: tiki_taka_high_press_shadow_drill
+  category: agility
+  name: High Press Shadow Drill
+  style: tiki_taka
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  equipment:
+  - ball
+  - cones
+  setup: Cone at 5 yards representing a ball/opponent. Starting cone at 8 yards.
+  steps:
+  - Begin at the starting cone.
+  - Clap to simulate losing possession.
+  - Sprint immediately to the ball cone and arrive in a low press stance within 6 seconds.
+  - Hands wide, body angled to block the most dangerous pass lane.
+  - Hold for 2 seconds, return, repeat 10 times.
+  coaching_points:
+  - 'The 6-second rule: most teams can organize themselves within 6 seconds'
+  - Arrive in an angled stance — force play in one direction.
+  - Practice reading which lane to block before arriving at the press.
+- id: gegenpressing_6_second_counter_press_sprint
+  category: agility
+  name: 6-Second Counter-Press Sprint
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - cones
+  setup: Cone A at your feet, cone B at 6–8 yards ahead representing the opponent who just won possession.
+  steps:
+  - Start at cone A. Clap to simulate losing the ball.
+  - Sprint at maximum intensity to cone B within 6 seconds.
+  - Arrive in a low, wide defensive stance — body angled to force play in one direction.
+  - Hold for 3 seconds (simulating the press window), return.
+  - 10 reps. Rest 30 seconds between each.
+  coaching_points:
+  - 'Reaction time matters: start sprinting IMMEDIATELY on the clap.'
+  - Don't arrive in a straight line — angle your approach to cut off the
+  - Teams have approximately 6 seconds of disorganization after winning
+  - 'CV Note: sprint mechanics, body angle on arrival, and acceleration'
+- id: gegenpressing_4v2_transition_rondo
+  category: passing
+  name: 4V2 Transition Rondo
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - team
+  equipment: []
+  setup: 12x12 yard square. 4 in possession, 2 defenders.
+  steps:
+  - 4 players keep possession with 2-touch limit.
+  - When defenders win the ball, BOTH the player who lost possession and a supporting player immediately
+    press the two defenders.
+  - Transition happens within 1 second of the turnover.
+  - If the two new "attackers" complete 3 passes without the pressers winning it back, they win the rep.
+  - 8-minute sessions.
+  coaching_points:
+  - The transition press must happen IMMEDIATELY — no walking or jogging
+  - The presser forces play one way; the second player cuts off the escape.
+  - This is the core gegenpressing mechanic drilled in isolation.
+- id: gegenpressing_3v2_pressing_trap
+  category: first_touch
+  name: 3V2 Pressing Trap
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - team
+  equipment:
+  - ball
+  setup: 20x15 yard pitch with a corner zone (5x5 yard) marked on one end. 3 pressers, 2 defenders with
+    ball.
+  steps:
+  - Defenders start with possession in the middle of the pitch.
+  - 3 pressers work together to force the defenders into the corner zone.
+  - Once defenders are in the corner zone, one presser steals the ball.
+  - If defenders escape the corner zone, reset.
+  - 6 reps. Swap roles.
+  coaching_points:
+  - One presser drives at the ball; the other two block the escape routes.
+  - Funnel play toward the touchline — never press toward the middle.
+  - 'Coordinate verbally: "drive right" so the player blocks the left exit.'
+- id: gegenpressing_recovery_run_positioning
+  category: agility
+  name: Recovery Run Positioning
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: Cone at an advanced position (final third). Cone at the defensive midfield position (30 yards
+    back).
+  steps:
+  - Sprint from the advanced cone to the defensive cone on signal.
+  - As you run, track the imaginary play over your shoulder.
+  - 'Arrive in a defensive mid-block position: compact, goal-side.'
+  - 8 reps. The goal is to sprint back into shape before the opponent can play forward.
+  coaching_points:
+  - 'This is the off-ball element of gegenpressing: when you cannot press,'
+  - Sprint at full pace — never jog. Jogging back is how gegenpressing
+  - Arrive compact — if you sprint past where you should be, you leave
+- id: gegenpressing_high_intensity_shuttle_runs
+  category: agility
+  name: High-Intensity Shuttle Runs
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  equipment:
+  - cones
+  setup: Cones at 0, 10, 20, 30, and 40 yards.
+  steps:
+  - Sprint 10 yards and back (20 yards total).
+  - Sprint 20 yards and back (40 yards total).
+  - Sprint 30 yards and back (60 yards total).
+  - Sprint 40 yards and back (80 yards total).
+  - That is 1 set. Rest 90 seconds. Complete 4 sets.
+  coaching_points:
+  - 'This builds the explosive endurance required for gegenpressing: short'
+  - Touch the cone each time — builds the habit of full commitment.
+  - 'Maintain sprint form under fatigue: drive knees, pump arms.'
+- id: gegenpressing_ball_recovery_and_forward_run
+  category: ball_control
+  name: Ball Recovery And Forward Run
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - pair
+  equipment:
+  - ball
+  setup: Attacker at 10 yards with a ball (simulating opponent). Presser starts behind them.
+  steps:
+  - Presser sprints to close down the attacker (simulating winning the ball).
+  - At close-down moment, attacker releases ball to simulated ground.
+  - Presser immediately pivots 180° and bursts forward 15 yards.
+  - 'Simulate counter-attack: receive from a second partner or strike a target.'
+  - 8 reps.
+  coaching_points:
+  - The 180° turn after the press must be instant — don't decelerate.
+  - This is the transition from defensive press to attacking counter.
+  - 'Klopp''s teams specifically train this moment: press → win → counter'
+- id: gegenpressing_4v4_transition_game
+  category: ball_control
+  name: 4V4 Transition Game
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - team
+  equipment:
+  - cones
+  - goal
+  setup: 30x20 yard pitch, two goals (or cones). 4v4 plus optional GKs.
+  steps:
+  - 'Normal 4v4 game with one rule: any time possession changes, both teams must press immediately — no
+    retreating.'
+  - If a team retreats more than 5 yards after losing the ball, the other team gets a free kick.
+  - 8-minute halves.
+  coaching_points:
+  - Every turnover is a pressing opportunity — make this automatic.
+  - The chaos this creates replicates a gegenpressing match environment.
+  - Reward teams who win the ball back within 6 seconds with an extra point.
+- id: gegenpressing_press_trigger_recognition
+  category: passing
+  name: Press Trigger Recognition
+  style: gegenpressing
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - team
+  equipment: []
+  setup: 6+ players in a 30-yard possession game.
+  steps:
+  - Play normal possession.
+  - 'Coach calls specific triggers: "bad touch," "back pass," or "head down."'
+  - On each trigger, ALL players immediately press the ball holder.
+  - The team learns to recognize WHEN to press vs. when to hold shape.
+  - 10-minute session.
+  coaching_points:
+  - Random pressing gets beaten easily — triggered pressing wins games.
+  - Back pass = ideal press trigger (opponent is playing backward).
+  - Head down = opponent cannot see the press coming; ideal time to press.
+  - 'Build this into muscle memory: trigger → reaction should be automatic.'
+- id: brazilian_ball_mastery_figure_8
+  category: ball_control
+  name: Ball Mastery Figure-8
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment:
+  - cones
+  setup: Two cones 1.5 yards apart. You dribble around them in a figure-8 pattern.
+  steps:
+  - Start between the cones.
+  - Weave around the left cone using the inside of your right foot.
+  - Come back through the center.
+  - Weave around the right cone using the inside of your left foot.
+  - Repeat continuously for 30 seconds.
+  - 'Next 30 seconds: use only the outside of each foot.'
+  - 'Next 30 seconds: alternate inside/outside each touch.'
+  - 3 sets of 90 seconds total.
+  coaching_points:
+  - Keep the ball within one foot of your feet at all times.
+  - Head up — know where you are in the space even while controlling.
+  - 'Increase speed each set: slow = technical, fast = game realistic.'
+  - 'CV Note: captures foot-to-ball proximity, body lean, and cadence.'
+- id: brazilian_carioca_lateral_footwork
+  category: passing
+  name: Carioca Lateral Footwork
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 8
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ladder
+  setup: 20-yard straight line. No equipment needed (or use a ladder).
+  steps:
+  - Face forward. Start at one end of the line.
+  - Step right foot across the body (in front of left foot).
+  - Step left foot to the left.
+  - Step right foot behind the left foot.
+  - Step left foot to the left.
+  - Repeat this crossover pattern the full 20 yards.
+  - Return with the same pattern going left.
+  - 6 lengths. Increase speed each length.
+  coaching_points:
+  - Hips should rotate with each cross-step — don't keep hips square.
+  - Stay on balls of feet; no heel striking.
+  - This is a foundational Brazilian warm-up; Brazilian players do this
+- id: brazilian_step_over_dribbling_circuit
+  category: ball_control
+  name: Step-Over Dribbling Circuit
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: 6 cones in a line, 3 yards apart.
+  steps:
+  - Dribble toward the first cone.
+  - 'At the cone: step your right foot over the ball (fake going right), then push the ball left with
+    the outside of your left foot.'
+  - Accelerate for 3 yards before the next cone.
+  - 'At the next cone: step-over the other direction.'
+  - Alternate direction at each cone.
+  - 8 runs. Time each one.
+  coaching_points:
+  - The step-over is a deception — your hips must follow the fake foot.
+  - Accelerate after the step-over — this is when you beat the defender.
+  - 'Keep the ball close: a long touch after the step-over lets the defender'
+  - 'Two-footed: practice going both ways — one-footed players are predictable.'
+  progression: Double step-over (two fakes, one direction change). Add speed pressure (timed runs).
+- id: brazilian_futsal_close_control_maze
+  category: ball_control
+  name: Futsal Close Control Maze
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: 8 cones in a tight maze pattern, gates 0.75 yards wide, spaced 1.5 yards apart. This is intentionally
+    tighter than a normal dribbling drill.
+  steps:
+  - Dribble through each gate using only 1–3 short touches.
+  - Keep the ball within 6 inches of your feet between touches.
+  - Use inside, outside, and sole of both feet.
+  - Head up — look through the next gate, not at the ball.
+  - 8 runs. Rest 20 seconds between each.
+  coaching_points:
+  - Futsal is played in tiny spaces; this drill simulates that.
+  - The tightness forces economy of touches — every touch has a purpose.
+  - 'This is why Brazilian players have such exceptional close control:'
+  - 'CV Note: foot placement, body lean, and touch frequency are visible.'
+- id: brazilian_elastico_move_drill
+  category: ball_control
+  name: Elastico Move Drill
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  setup: One cone as a defender, 3 yards of exit space on each side.
+  steps:
+  - Dribble at the cone at moderate pace.
+  - 'At 2 yards from the cone: touch the ball to the right using the outside of your right foot (makes
+    the defender think you''re going right).'
+  - In the same sweeping motion, immediately flick the ball left using the inside of your right foot.
+  - This all happens in one rapid motion.
+  - Burst left into the open space.
+  - 5 reps each direction. 3 sets.
+  coaching_points:
+  - The outside-inside touch must happen FAST — it's one motion, not two.
+  - The fake is the outside touch; the actual direction change is the inside.
+  - Made famous by Ronaldinho. Requires practice to make look natural.
+  - 'Work slowly at first: outside touch, pause, inside touch. Gradually'
+- id: brazilian_copacabana_1v1
+  category: ball_control
+  name: Copacabana 1V1
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  setup: 10x10 yard grid. Attacker at one end with ball, defender in the middle.
+  steps:
+  - Attacker tries to dribble past the defender and reach the opposite end.
+  - 'Any skill move permitted: step-over, elastico, feint, cut, acceleration.'
+  - If defender wins ball, they try to dribble to the attacker's end.
+  - 10 rounds per pair. Track who scores more.
+  coaching_points:
+  - Watch the defender's hips, not their feet — hips tell you where
+  - Commit to your move — hesitation is read instantly.
+  - After the move, accelerate immediately. The skill creates space; the
+  - This drill replicates the 1v1 situations that Brazilian players are
+- id: brazilian_freestyle_juggling_combos
+  category: shooting
+  name: Freestyle Juggling Combos
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 8
+  tags:
+  - solo
+  equipment:
+  - ball
+  setup: Open space. One ball.
+  steps:
+  - Right foot, left foot, right thigh, left thigh — repeat.
+  - Right foot, right thigh, head, left thigh, left foot — repeat.
+  - Right foot 3x, left foot 3x, alternate as fast as possible.
+  - Drop the ball from waist height, let it bounce once, then juggle.
+  - Count maximum consecutive juggles per session. Aim to improve weekly.
+  coaching_points:
+  - Relax your ankle on contact — tension causes the ball to bounce away.
+  - Strike the ball on the top of your foot (laces), not the toe.
+  - Juggling builds touch confidence — the ball starts to feel like an
+  - Brazilian legends like Ronaldinho developed their feel during daily
+- id: brazilian_first_touch_and_turn
+  category: first_touch
+  name: First Touch And Turn
+  style: brazilian
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - cones
+  - wall
+  setup: Wall at 8 yards. Two target cones at 45° angles, 5 yards ahead.
+  steps:
+  - Pass the ball firmly to the wall.
+  - 'As it rebounds, take a directional first touch: cushion the ball to the LEFT of your body.'
+  - Immediately drive 5 yards to the left target cone.
+  - Return, repeat to the right.
+  - 12 reps total, alternating left and right.
+  coaching_points:
+  - The first touch should set up movement — not stop the ball dead.
+  - Brazilian players receive with an intent already formed; the touch
+  - 'Practice both feet: left-foot first touch, right-foot first touch.'
+  - 'At pace, this becomes a turn drill: receive, turn, drive — one motion.'
+- id: direct_long_pass_accuracy
+  category: shooting
+  name: Long Pass Accuracy
+  style: direct
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  - hero
+  equipment: []
+  setup: 'Target zones (3x3 yards) at 25, 35, and 45 yards from your position. Two zones per distance:
+    left channel and right channel.'
+  steps:
+  - Ball at feet, take 1 touch to set.
+  - Strike a long pass to the 25-yard left target using laces and good hip rotation.
+  - Repeat to the 25-yard right target.
+  - Move to 35 yards, then 45 yards.
+  - 4 reps per target zone. Track accuracy percentage.
+  coaching_points:
+  - Plant foot points at the target.
+  - Strike through center-bottom of ball for height + distance.
+  - Body leans slightly back for height — but not excessively.
+  - Follow through toward target; hips rotate through the ball.
+  - 'CV Note: captures approach, plant foot, hip rotation, follow-through.'
+  progression: Reduce zones to 2x2 yards. Add a moving target (partner runs into zone).
+- id: direct_sprint_receive_shoot
+  category: shooting
+  name: Sprint-Receive-Shoot
+  style: direct
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  - cv
+  equipment:
+  - ball
+  - partner
+  - goal
+  setup: Partner at halfway line with ball. Striker starts 25 yards from goal. Gap in imaginary defensive
+    line at the 20-yard mark.
+  steps:
+  - On signal, sprint at full pace behind the imaginary defensive line.
+  - Partner plays a lofted through ball into the space at the 20-yard mark.
+  - Sprint onto the ball — receive it in stride.
+  - Shoot first time or take one controlling touch before shooting.
+  - Goal is to get the shot off within 2 seconds of receiving.
+  - 10 reps. Vary the ball height and angle.
+  coaching_points:
+  - 'The run must be timed: too early and you run offside; too late and the'
+  - Receive on your stronger foot whenever possible.
+  - Under the pressure of pace, technique breaks down — consciously maintain
+- id: direct_counter_attack_burst_sprint
+  category: ball_control
+  name: Counter-Attack Burst Sprint
+  style: direct
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  - cones
+  setup: Ball at your feet at the halfway line. Target cone 30–40 yards ahead in the opponent's half.
+  steps:
+  - Start from a standing start — simulating just winning possession.
+  - Sprint at full pace to the target cone with the ball.
+  - Keep the ball within 2 yards of your feet while at full sprint.
+  - Arrive at the target and immediately shoot/pass.
+  - 8 reps. Rest 45 seconds between each.
+  coaching_points:
+  - 'This is the direct style''s primary weapon: transition speed.'
+  - The first 3 yards of acceleration are the most important — burst
+  - Head up while dribbling at speed — this simulates the counter-attack
+- id: direct_box_to_box_stamina_run
+  category: agility
+  name: Box-To-Box Stamina Run
+  style: direct
+  difficulty: intermediate
+  duration_min: 15
+  tags:
+  - solo
+  equipment: []
+  setup: Two 18-yard lines (penalty boxes). Technical task at each end.
+  steps:
+  - Sprint from box to box (40 yards) — rest is done by completing the technical task, not by standing.
+  - 'Technical task option 1: 5 squat-stands (build leg endurance).'
+  - 'Technical task option 2: 10 ball juggling touches.'
+  - Complete 8 box-to-box runs with technical tasks.
+  - Rest 2 minutes. 3 full sets.
+  coaching_points:
+  - Direct play requires players with enormous engines — this develops it.
+  - The physical demand of pressing AND counter-attacking means fitness
+  - Maintain sprint form even in the final set.
+- id: direct_aerial_heading_drill
+  category: passing
+  name: Aerial Heading Drill
+  style: direct
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - pair
+  equipment:
+  - ball
+  - partner
+  setup: Partner with supply of balls, delivering crosses and serves from different positions. Target
+    zones in the box.
+  steps:
+  - Partner serves balls at varying heights from wide positions.
+  - 'Head each ball to a target zone: near post, center, far post.'
+  - Attack the ball — don't wait for it.
+  - Drive through the top half of the ball to direct it down.
+  - 4 sets of 8 headed balls.
+  coaching_points:
+  - Attack the ball early and at the highest point.
+  - Eyes open until contact.
+  - Firm neck, use whole body to generate power — not a passive nod.
+  - Direct play teams score frequently from set pieces and aerial balls;
+- id: direct_set_piece_delivery
+  category: passing
+  name: Set Piece Delivery
+  style: direct
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  setup: 'Ball on the ground at a corner arc or free kick position. Target zones in the box: near post,
+    penalty spot, far post.'
+  steps:
+  - Approach at 45° angle.
+  - Strike inside of ball (outside of foot for outswing; inside of foot for inswing).
+  - Aim to land in the penalty spot area, 6–12 feet high.
+  - '10 corners from each side. For free kicks:'
+  - Set the ball 20–30 yards from goal.
+  - 'Decide: curl or drive? Curl = inside of foot with follow-through across body. Drive = laces, minimal
+    curl, power.'
+  - 'Target: over or around the imaginary wall, into the corner.'
+  - 10 free kicks per session.
+  coaching_points:
+  - Consistent approach and run-up is what makes set pieces reliable.
+  - 'Vary your delivery: the first cross from that angle should be'
+  - Direct play teams score 30–40% of goals from set pieces — this is
+- id: direct_long_throw_in_technique
+  category: passing
+  name: Long Throw-In Technique
+  style: direct
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment: []
+  setup: Touchline. Target zones at 15, 20, and 25 yards into the field.
+  steps:
+  - Run-up of 4–5 yards parallel to the touchline.
+  - Grip the ball with both hands behind the head, thumbs touching.
+  - Arch back, plant both feet at the line.
+  - 'Drive through: release as your body drives forward, arms past ears.'
+  - Follow through with both arms after release.
+  coaching_points:
+  - In the direct style, a long throw into the box is a set-piece weapon —
+  - Both feet on the line at the point of release.
+  - Aim for the near-post area — dangerous and hardest to defend.
+- id: direct_driven_low_cross_from_wide
+  category: passing
+  name: Driven Low Cross From Wide
+  style: direct
+  difficulty: intermediate
+  duration_min: 10
+  tags:
+  - solo
+  - cv
+  equipment:
+  - ball
+  setup: 'Ball at the wide position, 10 yards outside the penalty area. Target zone: the 6-yard box and
+    penalty spot, along the ground.'
+  steps:
+  - Dribble to the edge of the penalty area from wide.
+  - At the cutting point, open your body and strike the ball with your laces — flat, low, across the face
+    of goal.
+  - Ball should travel at pace along the ground.
+  - 'Aim for the far post area: this forces the keeper to commit and creates scoring chances.'
+  - 10 reps each side. Track how many arrive in the target zone.
+  coaching_points:
+  - 'The driven low cross is the highest-percentage delivery: it forces a'
+  - Do not lift the ball — keep it on the ground.
+  - 'Get it off early: the longer you hold it, the more defenders block the lane.'

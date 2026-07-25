@@ -1,0 +1,16 @@
+{
+  "drill": "shooting_form", "sport": "soccer", "fps": 30, "contact_frame": 0,
+  "frames": [
+    { "t": 0.0, "landmarks": [
+      {"name": "left_shoulder",  "x": 0.40, "y": 0.30, "z": 0, "visibility": 1.0},
+      {"name": "right_shoulder", "x": 0.60, "y": 0.30, "z": 0, "visibility": 1.0},
+      {"name": "left_hip",       "x": 0.42, "y": 0.55, "z": 0, "visibility": 1.0},
+      {"name": "right_hip",      "x": 0.58, "y": 0.62, "z": 0, "visibility": 1.0},
+      {"name": "left_knee",      "x": 0.42, "y": 0.75, "z": 0, "visibility": 1.0},
+      {"name": "left_ankle",     "x": 0.46, "y": 0.93, "z": 0, "visibility": 1.0},
+      {"name": "left_heel",      "x": 0.40, "y": 0.95, "z": 0, "visibility": 1.0},
+      {"name": "left_foot_index","x": 0.52, "y": 0.92, "z": 0, "visibility": 1.0} ] },
+    { "t": 0.03, "landmarks": [
+      {"name": "right_foot_index", "x": 0.62, "y": 0.40, "z": 0, "visibility": 1.0} ] }
+  ]
+}

@@ -1,0 +1,24 @@
+# macOS / editor cruft
+.DS_Store
+
+# stray virtualenvs / caches at repo root (the real one lives in backend/.venv)
+.venv/
+__pycache__/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+
+# mobile (Expo)
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+
+# local tool state (regenerated)
+.claude-flow/
+.claude/.proven-config-version
+.claude/proven-config.json
+graphify-out/cache/
+
+# uploaded clips (retention window, see app/clips.py)
+backend/clips/

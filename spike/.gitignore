@@ -1,0 +1,8 @@
+# Real dev clips never enter git (free corpus, kept local)
+clips/
+*.mp4
+*.mov
+*.webm
+*.mkv
+# Exported landmark JSON from pose-spike.html (can be multi-MB; keep local)
+shot_*.json

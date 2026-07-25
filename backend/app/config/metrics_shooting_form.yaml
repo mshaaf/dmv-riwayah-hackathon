@@ -1,0 +1,8 @@
+drill: shooting_form
+sport: soccer
+kicking_side: right
+metrics:
+  plant_foot_angle_deg:    { ideal_min: 20, ideal_max: 28 }
+  knee_flexion_at_contact: { ideal_min: 25, ideal_max: 35 }
+  hip_rotation_deg:        { ideal_min: 35, ideal_max: 45 }
+  follow_through:          { type: categorical, ideal: full }

@@ -1,0 +1,168 @@
+{
+ "drill": "shooting_form",
+ "sport": "soccer",
+ "fps": 30,
+ "contact_frame": null,
+ "frames": [
+  {
+   "t": 0.0,
+   "landmarks": [
+    {
+     "name": "left_shoulder",
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_shoulder",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "left_hip",
+     "x": 0.42,
+     "y": 0.55,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_hip",
+     "x": 0.58,
+     "y": 0.65,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_foot_index",
+     "x": 0.55,
+     "y": 0.82,
+     "z": 0.0,
+     "visibility": 1.0
+    }
+   ]
+  },
+  {
+   "t": 0.0333,
+   "landmarks": [
+    {
+     "name": "left_shoulder",
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_shoulder",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "left_hip",
+     "x": 0.42,
+     "y": 0.55,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_hip",
+     "x": 0.58,
+     "y": 0.65,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_foot_index",
+     "x": 0.57,
+     "y": 0.83,
+     "z": 0.0,
+     "visibility": 1.0
+    }
+   ]
+  },
+  {
+   "t": 0.0667,
+   "landmarks": [
+    {
+     "name": "left_shoulder",
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_shoulder",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "left_hip",
+     "x": 0.42,
+     "y": 0.55,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_hip",
+     "x": 0.58,
+     "y": 0.65,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_foot_index",
+     "x": 0.59,
+     "y": 0.9,
+     "z": 0.0,
+     "visibility": 1.0
+    }
+   ]
+  },
+  {
+   "t": 0.1,
+   "landmarks": [
+    {
+     "name": "left_shoulder",
+     "x": 0.4,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_shoulder",
+     "x": 0.6,
+     "y": 0.3,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "left_hip",
+     "x": 0.42,
+     "y": 0.55,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_hip",
+     "x": 0.58,
+     "y": 0.65,
+     "z": 0.0,
+     "visibility": 1.0
+    },
+    {
+     "name": "right_foot_index",
+     "x": 0.61,
+     "y": 0.86,
+     "z": 0.0,
+     "visibility": 1.0
+    }
+   ]
+  }
+ ]
+}
